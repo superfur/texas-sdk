@@ -1,0 +1,12 @@
+[package]
+name = "evaluator"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+
+[dev-dependencies]
+rand = "0.8"

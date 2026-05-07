@@ -1,0 +1,43 @@
+{
+  "name": "@texas/sdk",
+  "version": "0.1.0",
+  "description": "High-performance Poker Intelligence SDK — hand evaluator & CFR GTO solver compiled to WASM",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./worker": {
+      "import": "./dist/worker-impl.js",
+      "types": "./dist/worker-impl.d.ts"
+    }
+  },
+  "files": [
+    "dist/",
+    "wasm/"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "keywords": [
+    "poker",
+    "wasm",
+    "hand-evaluator",
+    "cfr",
+    "gto",
+    "solver"
+  ],
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vitest": "^3.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  }
+}

@@ -1,0 +1,16 @@
+[package]
+name = "texas-bindings"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = { workspace = true }
+wee_alloc = { workspace = true }
+js-sys = { workspace = true }
+evaluator = { path = "../evaluator" }
+cfr = { path = "../cfr" }

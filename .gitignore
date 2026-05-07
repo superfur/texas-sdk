@@ -1,0 +1,6 @@
+/target
+/pkg
+/sdk/dist
+/sdk/node_modules
+/examples/node-integration/node_modules
+/.claude

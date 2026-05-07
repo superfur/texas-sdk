@@ -1,0 +1,15 @@
+[package]
+name = "cfr"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+fxhash = "0.2"
+bincode = { workspace = true }
+evaluator = { path = "../evaluator" }
+
+[dev-dependencies]
+rand = "0.8"
